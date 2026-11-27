@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Fathimathul Mufeeda — .NET Developer</title>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;800&family=Inter:wght@300;400;500&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="dot" id="dot"></div>
+
+  <nav>
+    <a class="l" href="#home">Home</a><a class="l" href="#skills">Skills</a><a class="l" href="#projects">Projects</a><a
+      class="l" href="#about">About</a><a class="l" href="#contact">Contact</a>
+    <a class="pill" href="#contact">Hire me</a>
+    <button class="burger" id="open" aria-label="Open menu"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"
+        stroke="currentColor" stroke-width="2" stroke-linecap="round">
+        <path d="M3 7h18M3 12h18M3 17h18" />
+      </svg></button>
+  </nav>
+  <div class="menu" id="menu">
+    <button class="x" id="close" aria-label="Close menu">×</button>
+    <a href="#home">Home</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#about">About</a><a
+      href="#contact">Contact</a>
+  </div>
+
+  <header class="hero" id="home">
+    <span class="label">Web developer</span>
+    <h1 class="name" aria-label="Fathimathul Mufeeda">
+      <span><i>Fathimathul</i></span><span><i>Mufeeda</i></span>
+    </h1>
+    <p class="s">I build fast, clean and thoughtful things for the web, from the pixel on the screen to the data behind
+      it.</p>
+  </header>
+
+  <div class="marq" aria-hidden="true">
+    <div class="track" id="track">
+      <span>C#</span><span>.NET</span><span>ASP.NET Core</span><span>Entity Framework</span><span>SQL
+        Server</span><span>LINQ</span><span>Angular</span><span>TypeScript</span><span>NgRx</span><span>Tailwind
+        CSS</span><span>REST APIs</span><span>Git</span>
+    </div>
+  </div>
+
+  <section id="what">
+    <div class="wrap">
+      <span class="label rv">What I do</span>
+      <p class="lead rv">I’m a .NET developer who builds clean, scalable web applications that people actually enjoy
+        using.</p>
+      <div class="cols">
+        <div class="col rv">
+          <h3>Build</h3>
+          <p>Full frontend applications in Angular and TypeScript, with clean code underneath. If it looks good but
+            feels slow, it isn’t finished.</p><a href="#projects">See projects</a>
+        </div>
+        <div class="col rv">
+          <h3>Connect</h3>
+          <p>ASP.NET Core Web APIs and SQL Server databases that keep data moving safely, so the front end always has
+            something real to show.</p><a href="#skills">See the stack</a>
+        </div>
+        <div class="col rv">
+          <h3>Solve</h3>
+          <p>I enjoy the bug that takes three hours and the fix that takes one line. Curious first, stubborn second.</p>
+          <a href="#contact">Work with me</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" style="padding-top:0">
+    <div class="wrap">
+      <span class="label rv">Skills</span>
+      <h2 class="rv">What I build with.</h2>
+      <div class="rv">
+        <a class="row" href="#projects">
+          <h3>Frontend</h3>
+          <p>Angular, TypeScript, NgRx and Tailwind CSS, on top of solid HTML, CSS and JavaScript.</p><span
+            class="ar">→</span>
+        </a>
+        <a class="row" href="#projects">
+          <h3>Backend</h3>
+          <p>C# and ASP.NET Core Web API, with REST APIs built on OOP, LINQ and collections.</p><span
+            class="ar">→</span>
+        </a>
+        <a class="row" href="#projects">
+          <h3>Databases</h3>
+          <p>SQL Server and Entity Framework: modelling data, writing queries, keeping things consistent.</p><span
+            class="ar">→</span>
+        </a>
+        <a class="row" href="#projects">
+          <h3>Tools</h3>
+          <p>Git for version control and clean, collaborative workflows.</p><span class="ar">→</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" style="padding-top:0">
+    <div class="wrap">
+      <span class="label rv">Projects</span>
+      <h2 class="rv">Recent builds.</h2>
+      <div class="grid">
+        <!-- Replace each card: change the title, text, tags, link, and swap the .img div for an <img> -->
+        <a class="proj rv" href="#" data-view>
+          <div class="img">
+            <div>Project image</div>
+          </div>
+          <div class="b">
+            <h3>Project name</h3>
+            <p>One line on what it does and the problem it solves.</p>
+            <div class="tags"><span>Angular</span><span>NgRx</span></div>
+          </div>
+        </a>
+        <a class="proj rv" href="#" data-view>
+          <div class="img">
+            <div>Project image</div>
+          </div>
+          <div class="b">
+            <h3>Project name</h3>
+            <p>One line on what it does and the problem it solves.</p>
+            <div class="tags"><span>TypeScript</span><span>Tailwind CSS</span></div>
+          </div>
+        </a>
+        <a class="proj rv" href="#" data-view>
+          <div class="img">
+            <div>Project image</div>
+          </div>
+          <div class="b">
+            <h3>Project name</h3>
+            <p>One line on what it does and the problem it solves.</p>
+            <div class="tags"><span>ASP.NET Core</span><span>SQL Server</span></div>
+          </div>
+        </a>
+        <a class="proj rv" href="#" data-view>
+          <div class="img">
+            <div>Project image</div>
+          </div>
+          <div class="b">
+            <h3>Project name</h3>
+            <p>One line on what it does and the problem it solves.</p>
+            <div class="tags"><span>C#</span><span>Entity Framework</span></div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- <section id="writing" style="padding-top:0">
+    <div class="wrap">
+      <span class="label rv">Selected writing</span>
+      <h2 class="rv">What I’m learning.</h2>
+      <div class="rv">
+        <a class="w" href="#">
+          <h3>Why my first Angular app broke, and what it taught me</h3><small>Dev.to</small><small
+            class="y">2026</small>
+        </a>
+        <a class="w" href="#">
+          <h3>CSS Grid vs Flexbox: how I decide in five seconds</h3><small>Blog post</small><small
+            class="y">2026</small>
+        </a>
+        <a class="w" href="#">
+          <h3>Building my first REST API with ASP.NET Core</h3><small>Tutorial</small><small class="y">2026</small>
+        </a>
+        <a class="w" href="#">
+          <h3>Five debugging habits that save me hours</h3><small>Hashnode</small><small class="y">2026</small>
+        </a>
+        <a class="w" href="#">
+          <h3>How I structure a project before writing any code</h3><small>Personal essay</small><small
+            class="y">2026</small>
+        </a>
+        <a class="w" href="#">
+          <h3>Making a website accessible: the basics I wish I’d known sooner</h3><small>Blog post</small><small
+            class="y">2026</small>
+        </a>
+      </div>
+    </div>
+  </section> -->
+
+  <section id="about" style="padding-top:0">
+    <div class="wrap about">
+      <div class="frame rv" role="img" aria-label="Photo placeholder">FM</div>
+      <div class="rv">
+        <span class="label">About</span>
+        <h2 style="margin-bottom:32px">About Mufeeda.</h2>
+        <p>I’m Fathimathul Mufeeda, a .NET developer passionate about building clean, scalable web applications. I work
+          with C# and have a strong grip on OOP, LINQ and collections.</p>
+        <p>I’ve built full frontend applications with Angular, TypeScript, NgRx and Tailwind CSS, and I’m now moving
+          into backend development with ASP.NET Core Web API and SQL Server. I’m always learning, and I like teams that
+          are too.</p>
+        <div class="stack">
+          <div>
+            <h4>Frontend</h4>
+            <ul>
+              <li>Angular &amp; TypeScript</li>
+              <li>NgRx</li>
+              <li>Tailwind CSS</li>
+              <li>HTML, CSS &amp; JavaScript</li>
+            </ul>
+          </div>
+          <div>
+            <h4>Backend</h4>
+            <ul>
+              <li>C# (OOP, LINQ)</li>
+              <li>ASP.NET Core Web API</li>
+              <li>Entity Framework</li>
+              <li>SQL Server &amp; Git</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <span class="label" style="color:var(--primary-fg)">Contact</span>
+      <h2>Let’s build something.</h2>
+      <div class="grid2">
+        <div>
+          <p>Got a project, an internship, or just an idea you can’t shake? Tell me what you’re making and when you need
+            it. I answer every message.</p>
+          <ul>
+            <li>Open to full-time roles, internships and freelance work</li>
+            <li>Usually replies within a day</li>
+          </ul>
+        </div>
+        <div><a class="mail" href="mailto:yourname@email.com">yourname@email.com <span>↗</span></a></div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <b>Fathimathul Mufeeda</b>
+      <div class="fl"><a href="mailto:yourname@email.com">Email</a><a href="https://www.linkedin.com/in/your-handle"
+          target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/your-handle" target="_blank"
+          rel="noopener">GitHub</a></div>
+      <span class="muted">© 2026</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
