@@ -486,65 +486,160 @@ nav a.l:hover {
 }
 
 /* contact */
+/* contact */
 .contact {
     background: var(--primary);
     color: var(--primary-fg);
-    position: relative;
-    overflow: hidden;
-    padding: 80px 0
+    padding: 80px 0;
+    overflow: hidden
 }
 
-.contact h2 {
-    font-size: clamp(32px, 5.5vw, 76px);
-    line-height: .95;
+.ct-grid {
+    display: grid;
+    grid-template-columns: .85fr 1.15fr;
+    gap: 56px;
+    align-items: start
+}
+
+.ct-title{font:800 clamp(40px,5.5vw,76px)/.95 Syne,sans-serif;text-transform:uppercase;letter-spacing:-.03em;color:var(--primary-fg);margin:0 0 32px}
+
+.ct-links a {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 0;
+    border-bottom: 1px solid hsla(110, 17%, 13%, .25);
+    font: 600 clamp(24px, 2.6vw, 34px)/1 Syne, sans-serif;
+    letter-spacing: -.02em;
+    transition: padding-left .3s
+}
+
+.ct-links a:hover {
+    padding-left: 8px
+}
+
+.ct-links svg {
+    width: 22px;
+    height: 22px;
+    transition: transform .3s
+}
+
+.ct-links a:hover svg {
+    transform: translate(4px, -4px)
+}
+
+.ct-chips {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    margin-top: 32px
+}
+
+.ct-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 18px;
+    border: 1px solid hsla(110, 17%, 13%, .35);
+    border-radius: 8px;
+    background: transparent;
+    color: inherit;
+    font: 400 15px Inter, sans-serif;
+    cursor: pointer;
+    transition: background .2s
+}
+
+.ct-chip:hover {
+    background: hsla(110, 17%, 13%, .08)
+}
+
+.ct-chip svg {
+    width: 18px;
+    height: 18px;
+    flex: none
+}
+
+.ct-card {
+    background: var(--bg);
+    color: var(--fg);
+    border-radius: 20px;
+    padding: 44px
+}
+
+.ct-card h2 {
+    font-size: clamp(26px, 3.2vw, 44px);
+    line-height: 1.05;
     letter-spacing: -.03em;
-    text-transform: uppercase;
-    font-weight: 800;
+    margin-bottom: 14px
+}
+
+.ct-card>p {
+    color: var(--muted);
+    font-size: 16px;
+    max-width: 520px;
     margin-bottom: 32px
 }
 
-.contact .grid2 {
+.ct-row {
     display: grid;
-    grid-template-columns: 1.2fr 1fr;
-    gap: 40px;
-    align-items: end
+    grid-template-columns: 1fr 1fr;
+    gap: 20px
 }
 
-.contact p {
-    font-size: 17px;
-    max-width: 520px
+.ct-card label {
+    display: block;
+    font: 500 13px Inter, sans-serif;
+    margin-bottom: 20px
 }
 
-.mail {
+.ct-card input,
+.ct-card textarea {
+    display: block;
+    width: 100%;
+    margin-top: 8px;
+    padding: 14px 16px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    color: var(--fg);
+    font: 300 15px Inter, sans-serif;
+    transition: border-color .2s
+}
+
+.ct-card textarea {
+    min-height: 130px;
+    resize: vertical
+}
+
+.ct-card input::placeholder,
+.ct-card textarea::placeholder {
+    color: var(--muted);
+    opacity: .7
+}
+
+.ct-card input:focus,
+.ct-card textarea:focus {
+    outline: 0;
+    border-color: var(--primary)
+}
+
+.ct-send {
     display: inline-flex;
     align-items: center;
-    gap: 14px;
-    background: var(--primary-fg);
-    color: var(--fg);
-    font: 600 clamp(15px, 1.6vw, 20px) Syne;
-    padding: 16px 26px;
+    gap: 10px;
+    background: var(--primary);
+    color: var(--primary-fg);
+    border: 0;
     border-radius: 99px;
-    transition: transform .25s;
-    word-break: break-all
+    padding: 16px 28px;
+    font: 500 15px Inter, sans-serif;
+    cursor: pointer;
+    transition: transform .2s
 }
 
-.mail:hover {
-    transform: translateY(-4px) rotate(-1deg)
-}
-
-.contact ul {
-    padding: 0;
-    margin-top: 28px;
-    display: flex;
-    flex-direction: column;
-    gap: 10px
-}
-
-.contact li {
-    list-style: none;
-    font-size: 16px;
-    border-top: 1px solid hsla(110, 17%, 13%, .3);
-    padding-top: 10px
+.ct-send:hover {
+    transform: translateY(-3px)
 }
 
 /* footer */
@@ -720,4 +815,17 @@ footer b {
     }
 
     .name i {
-        transform: none}}
+        transform: none}
+                .ct-grid {
+                    grid-template-columns: 1fr;
+                    gap: 40px
+                }
+        
+                .ct-row {
+                    grid-template-columns: 1fr;
+                    gap: 0
+                }
+        
+                .ct-card {
+                    padding: 28px 22px}
+    }

@@ -183,7 +183,7 @@
     <div class="wrap about">
       <div class="frame rv"><img src="portfoliopicture.png" alt="Portrait of Fathimathul Mufeeda"></div>
       <div class="rv">
-        <span class="label">About</span>
+        <span class="label"></span>
         <h2 style="margin-bottom:32px">About Me.</h2>
         <p>I’m Fathimathul Mufeeda, a .NET developer passionate about building clean, scalable web applications. I work
           with C# and have a strong grip on OOP, LINQ and collections.</p>
@@ -215,22 +215,73 @@
   </section>
 
   <section class="contact" id="contact">
-    <div class="wrap">
-      <span class="label" style="color:var(--primary-fg)">Contact</span>
-      <h2>Let’s build something.</h2>
-      <div class="grid2">
-        <div>
-          <p>Got a project, an internship, or just an idea you can’t shake? Tell me what you’re making and when you need
-            it. I answer every message.</p>
-          <ul>
-            <li>Open to full-time roles, internships and freelance work</li>
-            <li>Usually replies within a day</li>
-          </ul>
+    <div class="wrap ct-grid">
+  
+      <div class="ct-left rv">
+        <span class="label" style="color:var(--primary-fg)">Contact</span>
+        <h2 class="ct-title">GET IN TOUCH</h2>
+  
+        <div class="ct-links">
+          <a href="https://www.linkedin.com/in/your-handle" target="_blank" rel="noopener">LinkedIn
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="M7 17 17 7M8 7h9v9" />
+            </svg></a>
+          <a href="https://github.com/your-handle" target="_blank" rel="noopener">GitHub
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="M7 17 17 7M8 7h9v9" />
+            </svg></a>
+          <a href="https://www.instagram.com/your-handle" target="_blank" rel="noopener">Instagram
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="M7 17 17 7M8 7h9v9" />
+            </svg></a>
+          <a href="https://wa.me/910000000000" target="_blank" rel="noopener">WhatsApp
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="M7 17 17 7M8 7h9v9" />
+            </svg></a>
         </div>
-        <div><a class="mail" href="mailto:yourname@email.com">yourname@email.com <span>↗</span></a></div>
+  
+        <div class="ct-chips">
+          <button class="ct-chip" type="button" data-copy="yourname@email.com" aria-label="Copy email">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+              stroke-linejoin="round">
+              <rect x="9" y="9" width="11" height="11" rx="2" />
+              <path d="M5 15V6a2 2 0 0 1 2-2h9" />
+            </svg>
+            <span>yourname@email.com</span>
+          </button>
+          <a class="ct-chip" href="tel:+910000000000">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z" />
+            </svg>
+            <span>+91 00000 00000</span>
+          </a>
+        </div>
       </div>
+  
+      <form class="ct-card rv" id="ctForm">
+        <h2>Tell me what you’re working on.</h2>
+        <p>Even if it’s just an early idea or a question about architecture, you can send me a message directly.</p>
+        <div class="ct-row">
+          <label>Your Name<input type="text" name="name" placeholder="John Doe" required></label>
+          <label>Your Email<input type="email" name="email" placeholder="john@example.com" required></label>
+        </div>
+        <label>Message<textarea name="message" placeholder="Tell me about your project, timeline, or requirements..."
+            required></textarea></label>
+        <button class="ct-send" type="submit">Send message
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="m22 2-7 20-4-9-9-4zM22 2 11 13" />
+          </svg>
+        </button>
+      </form>
+  
     </div>
-  </section>
+    </section>
 
   <footer>
     <div class="wrap">
